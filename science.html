@@ -1,0 +1,67 @@
+<h1><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input{
+            padding: 12px 15px;
+            border: none;
+            border-radius: 30px;
+            background: brown;
+            font-size: 16px;
+            margin: 10px;
+        }
+        button{
+            background: palevioletred;
+            border: none;
+            padding: 12px 15px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button h
+    </style>
+</head>
+<body style="background-color: aqua; text-align: center;">
+    <h1>Welcome Student Sceince Major</h1>
+    <h2>Please, enter your score</h2>
+    <input type="number" id="khmer" placeholder="khmer(0-75)" id="khmer">
+    <h2 id="h2khmer" style="display: inline;"></h2> <br>
+    <input type="number" id="math" placeholder="math(0-125)" id="math">
+    <h2 id="h2math" style="display: inline;"></h2> <br>
+    <input type="number" id="his" placeholder="his(0-75)" id="his">
+    <h2 id="h2his" style="display: inline;"></h2> <br>
+     <button onclick="grade()">Grade</button> <br>
+    <script>
+        function find_grade(score){
+            if (score>=90)gr="A";
+            else if (score>=80)gr="B";
+            else if (score>=70)gr="C";
+            else if (score>=60)gr="D";
+            else if (score>=50)gr="E";
+            else gr="F";
+            return(gr);
+        }
+            function grade(){
+                //khmer
+            khmers=parseFloat(document.getElementById("khmer").value);
+            khmers_score=(khmers*100)/75;
+            gr_khmer=find_grade(khmers_score);
+                document.getElementById("h2khmer").innerHTML=" Khmer Grade:"+gr_khmer;
+                //math
+            maths=parseFloat(document.getElementById("math").value);
+            maths_score=(maths*100)/125;
+            gr_math=find_grade(maths_score);
+                document.getElementById("h2math").innerHTML="Math Grade:"+gr_math;
+                //math
+            hiss=parseFloat(document.getElementById("his").value);
+            hiss_score=(hiss*100)/75;
+            gr_his=find_grade(hiss_score);
+                document.getElementById("h2his").innerHTML="History Grade:"+gr_his;
+            }
+    </script>
+</body>
+</html></h1>
